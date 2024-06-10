@@ -1,2 +1,0 @@
-Page Author:
-Atish Joottun
