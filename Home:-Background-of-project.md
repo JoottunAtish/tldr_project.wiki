@@ -54,10 +54,6 @@ This can arise a few issues such as `Protocol Ossification`. Protocol ossificati
 Our aim is to provide a framework that will help countries to check or if we have already scan them, can see and analyse this results.
 
 
-###### Authors of code:
-- `Atish Joottun`
-- `Poshan Peeroo`
-- `Kevin Yerkiah`
 
 ###### Author of WIKI-page:
 - `Atish Joottun`
