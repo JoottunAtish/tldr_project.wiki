@@ -17,7 +17,7 @@ In computer security, Encryption is what protects our online data. Encrpytion is
 
 Here is a blog that explains the encryption [`SHA-256 - By SSLDragon`](https://www.ssldragon.com/blog/sha-256-algorithm/).
 
-Given enough time and resources, any algorithm can be broken. Currently, the most powerful classical encryption is `AES 256-bit encryption`. It is currently unbroken. brute forcing such algorithm will take `millions of years` using classical computing. However, a Quantum computer, will only need `seconds or minutes`.
+Given enough time and resources, any algorithm can be broken. Currently, the most powerful classical encryption is `AES 256-bit encryption`. It is currently unbroken. brute forcing such algorithm will take `millions of years`. Using classical computing however, will only need either `seconds or minutes`.
 
 Refer to this [`paper`](https://dl.acm.org/doi/pdf/10.1145/190616.190617) for more information about how quantum computing can affect cryptography.
 
